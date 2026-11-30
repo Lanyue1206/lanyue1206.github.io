@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bus Stop Heat and Transit Equity — Lanyue Zhang</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="map-viewer.js" defer></script>
+  <style>
+    .detail-page { padding: 55px 0 90px; }
+    .back-link { font-size: 12px; color: var(--muted); letter-spacing: .04em; }
+    .project-layout { display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,.8fr); gap: 55px; align-items: start; margin-top: 40px; }
+    .map-button { display: block; border: 0; padding: 0; width: 100%; background: transparent; cursor: zoom-in; }
+    .map-large { width: 100%; height: auto; }
+    .zoom-caption { font-size: 12px; color: var(--muted); margin: 12px 0; }
+    .detail-info h1 { font: 600 clamp(36px,4vw,58px)/1.08 var(--serif); margin: 12px 0 20px; }
+    .award-line { color: #66502f; font-size: 13px; font-weight: 700; line-height: 1.6; }
+    .info-block { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 24px; }
+    .info-heading { font-size: 11px; font-weight: 600; color: var(--muted); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 12px; }
+    .detail-info p:not(.eyebrow):not(.award-line) { font-size: 14px; color: #484848; line-height: 1.8; }
+    .metadata { display: grid; grid-template-columns: 85px 1fr; gap: 10px 15px; font-size: 13px; line-height: 1.7; }
+    .metadata dt { color: var(--muted); } .metadata dd { margin: 0; }
+    @media(max-width:800px) { .project-layout { grid-template-columns: 1fr; gap: 30px; } .detail-page { padding-top: 30px; } }
+  </style>
+</head>
+<body>
+  <header class="site-header"><nav class="nav container" aria-label="Main navigation">
+    <a class="logo" href="../index.html">LANYUE ZHANG</a>
+    <div class="nav-links"><a href="../index.html">Home</a><a href="../work.html">Maps</a><a href="../about.html">About</a><a href="../about.html#portfolio-contact">Contact</a></div>
+  </nav></header>
+  <main class="container detail-page">
+    <a class="back-link" href="../work.html">← ALL WORK / 2026</a>
+    <div class="project-layout">
+      <div>
+        <a class="map-button" href="../images/bus-stop-heat-equity.jpg" aria-label="Enlarge project map">
+          <img class="map-large" id="projectMap" src="../images/bus-stop-heat-equity.jpg" alt="Bus stop heat mitigation priority map with a downtown Carrboro inset, land surface temperature and tree canopy cover maps.">
+        </a>
+        <p class="zoom-caption">Click the map to enlarge. Scroll to zoom · Drag to explore.</p>
+      </div>
+      <article class="detail-info">
+        <p class="eyebrow">Independent Project / GIS Day 2026</p>
+        <h1>Bus Stop Heat and Transit Equity in Chapel Hill–Carrboro, NC</h1>
+        <p class="award-line">Honorable Mention · UNC GIS Day 2026 Map Competition</p>
+        <section class="info-block"><h2 class="info-heading">Description</h2>
+          <p>This independent GIS project examines how urban heat exposure and transportation vulnerability overlap across bus stops in Chapel Hill and Carrboro, North Carolina. It identifies locations where heat mitigation could benefit communities with limited access to private vehicles.</p>
+          <p>I integrated summer land surface temperature from Landsat 8/9, tree canopy cover, bus stop locations, and census data on households without a vehicle. I developed a weighted heat mitigation priority score combining surface heat (25%), canopy deficit (25%), and the percentage of zero-vehicle households (50%). The final map combines a regional overview, a detailed inset of the highest-priority stops, and maps of temperature and canopy cover.</p>
+        </section>
+        <section class="info-block"><h2 class="info-heading">Key Findings</h2>
+          <p>All ten highest-priority stops were concentrated in downtown Carrboro. The regression analysis showed that a 10-percentage-point increase in tree canopy cover was associated with a 1.51°C (2.72°F) lower land surface temperature (R² = 0.634).</p>
+          <p>The results highlight potential locations for shade improvements and tree planting. The score is a screening tool rather than a direct measure of individual transit riders' heat exposure or travel behavior.</p>
+        </section>
+        <section class="info-block"><h2 class="info-heading">Project Information</h2>
+          <dl class="metadata">
+            <dt>Year</dt><dd>November 2026</dd>
+            <dt>Type</dt><dd>Independent GIS project</dd>
+            <dt>Methods</dt><dd>Spatial data integration, weighted suitability scoring, regression analysis, thematic cartography</dd>
+            <dt>Data</dt><dd>Chapel Hill Transit GTFS (2026); Landsat 8/9 (summer 2025); USFS Tree Canopy Cover (2025); 2024 ACS; UNC GIS Day 2026 Geodatabase</dd>
+            <dt>Category</dt><dd>Urban heat, transit equity, remote sensing, environmental GIS</dd>
+            <dt>Projection</dt><dd>WGS 84 / UTM Zone 17N</dd>
+          </dl>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><span>© Lanyue Zhang</span><span>GIS · Cartography · Environmental Research</span></div></footer>
+</body>
+</html>
