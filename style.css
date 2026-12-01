@@ -285,11 +285,10 @@ h1, h2, h3, p {
 
 /* Responsive Layout */
 
-@media (min-width: 641px) {
-  .about-photo-frame {
-    margin-top: calc(clamp(2.5rem, 7vw, 4.5rem) + 18px);
+@media (max-width: 700px) {
+  .container {
+    width: 90%;
   }
-}
 
   .site-header {
     padding: 22px 0;
@@ -756,3 +755,10 @@ body .analysis-header h2 {
   }
 }
 /* End homepage photo background */
+
+/* Align the About photo frame with the heading underline. */
+@media (min-width: 641px) {
+  .about-layout .about-photo-frame {
+    margin-top: calc(clamp(2.5rem, 7vw, 4.5rem) + 18px);
+  }
+}
