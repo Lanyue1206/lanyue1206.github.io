@@ -44,7 +44,7 @@
           <p> <strong>Skills:</strong> ArcGIS Pro, QGIS, Google Earth Engine,Python, R, JavaScript, Microsoft Suite.</p>
         </div>
       </div>
-<!-- END PORTFOLIO SKILLS -->
+    </section>
 
 <!-- BEGIN PORTFOLIO CONTACT -->
 <section class="container portfolio-contact" id="portfolio-contact">
@@ -70,6 +70,7 @@
 <style>
   .portfolio-contact {
     max-width: 720px;
+    text-align: center;
     margin-block: 3rem 5rem;
     padding-top: 2rem;
     border-top: 1px solid var(--line, #dedbd4);
@@ -79,7 +80,7 @@
     margin: 0 0 0.75rem;
     font: 600 clamp(2rem, 5vw, 3rem)/1.1 var(--serif, Georgia);
   }
-  .contact-links { display: flex; gap: 1.25rem; }
+  .contact-links { display: flex; justify-content: center; gap: 1.25rem; }
   .contact-links a { text-decoration: underline; text-underline-offset: 0.2em; }
   #portfolio-message { display: grid; gap: 0.65rem; margin-top: 1.5rem; }
   #portfolio-message :is(input[type="email"], textarea, button) {
@@ -91,7 +92,7 @@
     background: transparent;
   }
   #portfolio-message textarea { resize: vertical; }
-  #portfolio-message button { justify-self: start; cursor: pointer; }
+  #portfolio-message button { justify-self: center; cursor: pointer; }
   #portfolio-message [role="status"] { margin: 0; }
 </style>
 
