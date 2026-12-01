@@ -217,7 +217,16 @@ h1, h2, h3, p {
 /* Work Archive */
 
 .page-intro {
-  padding: 95px 0 65px;
+  padding: 35px 0 25px;
+}
+
+.page-intro .section-title {
+  margin-bottom: 15px;
+}
+
+.page-intro .body-text {
+  margin-bottom: 0;
+  line-height: 1.5;
 }
 
 .year-heading {
